@@ -22,13 +22,16 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 
 <h2>List of Prerequisites</h2>
 
-- Item 1
-- Item 2
-- Item 3
-- Item 4
-- Item 5
+- Item 1 - PHP Manager for IIS
+- Item 2 - Rewrite Module 
+- Item 3 - PHP 7.3.8
+- Item 4 - VC_redist.x86.exe.
+- Item 5 - MySQL 5.5.62
+- Item 6 - osTicket-v1.15.8.zip
+- Item 7 - HeidiSQL
 
-<h2>Installation Steps</h2>
+  
+- <h2>Installation Steps</h2>
 
 <p>
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
